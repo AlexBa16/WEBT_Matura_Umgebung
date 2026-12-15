@@ -1,5 +1,0 @@
-# CSRF protection for forms (stateless token ids are configured in csrf_protection.yaml)
-framework:
-    form:
-        csrf_protection:
-            token_id: submit
